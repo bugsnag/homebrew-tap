@@ -5,22 +5,22 @@ class BugsnagCli < Formula
 
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.8/x86_64-macos-bugsnag-cli"
-      sha256 "71311015b9771cf727e0451799a882e586dc841ad3adf9a5309d606a9a33afa1"
+      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.9/x86_64-macos-bugsnag-cli"
+      sha256 "fbb17caf115d7eaa009d821968363a20da40a7734a9f5d559fb9fbc12603d0b3"
     elsif Hardware::CPU.arm?
-      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.8/arm64-macos-bugsnag-cli"
-      sha256 "c1426be932d5869cb5492dbee9afd4948e5095728b5a0195fe854b66a338ad72"
+      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.9/arm64-macos-bugsnag-cli"
+      sha256 "649cc787292ceee938501dfc0a978feabae401af3cfd60b2261aea1a73c021b4"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.8/x86_64-linux-bugsnag-cli"
-      sha256 "4eb44cb4a4add37ea3f29b886901b8a04aee142697dac3f51825556fe522cf0b"
+      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.9/x86_64-linux-bugsnag-cli"
+      sha256 "925633056670e1d4835fb2b50d75181ac32a5abd0c24b5c6981ef828b0667140"
     elsif Hardware::CPU.arm?
-      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.8/arm64-linux-bugsnag-cli"
-      sha256 "6a7cbf79fe19995bb945a4096b0312a8a428b13c6f74e07e6610aca37b151672"
+      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.9/arm64-linux-bugsnag-cli"
+      sha256 "68b61dc1f149b83908a0fe7f8042bdcf926b50d0c32d11450be5b560fd795330"
     elsif Hardware::CPU.is_32_bit?
-      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.8/i386-linux-bugsnag-cli"
-      sha256 "e59f457da2bbba7fdfc9658267da0bf115e7e3561c35806aa965481f5e879181"
+      url "https://github.com/bugsnag/bugsnag-cli/releases/download/v3.10.9/i386-linux-bugsnag-cli"
+      sha256 "3a3ce20e4f41dd68d80151294b4855513e39495e53790c9e38285d496e760365"
     end
   end
 
