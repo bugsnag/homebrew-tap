@@ -12,6 +12,7 @@ Update bugsnag-cli to [v3.10.3](https//github.com/bugsnag/bugsnag-cli/releases/t
 Update bugsnag-cli to [v3.10.2](https//github.com/bugsnag/bugsnag-cli/releases/tag/v3.10.2) [#22](https://github.com/bugsnag/homebrew-tap/pull/22)
 Update bugsnag-cli to [v3.10.1](https//github.com/bugsnag/bugsnag-cli/releases/tag/v3.10.1) [#21](https://github.com/bugsnag/homebrew-tap/pull/21)
 Update bugsnag-cli to [v3.10.8](https//github.com/bugsnag/bugsnag-cli/releases/tag/v3.10.8) [#29](https://github.com/bugsnag/homebrew-tap/pull/29)
+Update bugsnag-cli to [v3.10.9](https//github.com/bugsnag/bugsnag-cli/releases/tag/v3.10.9) [#30](https://github.com/bugsnag/homebrew-tap/pull/30)
 
 ## [0.1.7] - 2026-03-31
 
